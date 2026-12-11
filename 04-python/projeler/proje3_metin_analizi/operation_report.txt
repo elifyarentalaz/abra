@@ -1,0 +1,11 @@
+Toplam kelime sayisi: 65
+En sik kullanilan kelime: erken
+Cumle sayisi: 7
+Ortalama kelime uzunlugu: 5.43
+Aranan kelime: tost
+Eslesme sayisi: 2
+Yeni kelime: simit
+Degistirilen kelime sayisi: 2
+Analiz suresi: 8.916854858398438e-05
+Arama suresi: 2.193450927734375e-05
+Degistirme suresi: 5.0067901611328125e-06

@@ -1,0 +1,50 @@
+{
+    "kitaplar": [
+        {
+            "isbn": "9789750718533",
+            "ad": "Kürk Mantolu Madonna",
+            "yazar": "Sabahattin Ali",
+            "adet": 2
+        },
+        {
+            "isbn": "9789750719387",
+            "ad": "İnce Memed",
+            "yazar": "Yaşar Kemal",
+            "adet": 1
+        },
+        {
+            "isbn": "9789750738609",
+            "ad": "Tutunamayanlar",
+            "yazar": "Oğuz Atay",
+            "adet": 1
+        },
+        {
+            "isbn": "9789754587586",
+            "ad": "Saatleri Ayarlama Enstitüsü",
+            "yazar": "Ahmet Hamdi Tanpınar",
+            "adet": 3
+        },
+        {
+            "isbn": "9789750806582",
+            "ad": "Simyacı",
+            "yazar": "Paulo Coelho",
+            "adet": 2
+        },
+        {
+            "isbn": "9789754589023",
+            "ad": "Suç ve Ceza",
+            "yazar": "Dostoyevski",
+            "adet": 1
+        }
+    ],
+    "oduncler": [
+        {
+            "isbn": "9789750718533",
+            "kisi": "Zeynep"
+        },
+        {
+            "isbn": "9789750806582",
+            "kisi": "Mert"
+        }
+    ]
+}
