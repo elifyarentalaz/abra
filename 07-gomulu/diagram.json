@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "author": "Anonymous maker",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-st-nucleo-c031c6", "id": "nucleo", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-lcd2004", "id": "lcd1", "top": 20, "left": 400, "attrs": { "pins": "i2c" } },
+    { "type": "wokwi-servo", "id": "servo1", "top": 290, "left": 440, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": 400, "left": 220, "rotate": 180, "attrs": {} },
+    { "type": "wokwi-logic-analyzer", "id": "logic1", "top": 380, "left": 0, "attrs": {} }
+  ],
+  "connections": [
+    [ "$serialMonitor:TX", "nucleo:PA3", "", [] ],
+    [ "$serialMonitor:RX", "nucleo:PA2", "", [] ],
+    [ "nucleo:PA2", "logic1:D0", "green", [ "h-30", "*", "h-10" ] ],
+    [ "nucleo:GND.1", "logic1:GND", "black", [ "h-45", "*", "h-10" ] ],
+    [ "nucleo:3V3.2", "pot1:VCC", "red", [ "h55", "v155", "*", "v-10" ] ],
+    [ "nucleo:A0", "pot1:SIG", "gold", [ "h40", "v80", "*", "v-20" ] ],
+    [ "nucleo:GND.6", "pot1:GND", "black", [ "h70", "v100", "*", "v-30" ] ],
+    [ "nucleo:5V.3", "lcd1:VCC", "red", [ "h50", "*", "h-20" ] ],
+    [ "nucleo:GND.9", "lcd1:GND", "black", [ "h90", "*", "h-30" ] ],
+    [ "nucleo:D14", "lcd1:SDA", "orange", [ "h115", "*", "h-15" ] ],
+    [ "nucleo:D15", "lcd1:SCL", "green", [ "h125", "*", "h-10" ] ],
+    [ "nucleo:5V.3", "servo1:V+", "red", [ "h50", "*", "h-30" ] ],
+    [ "nucleo:GND.7", "servo1:GND", "black", [ "h65", "*", "h-20" ] ],
+    [ "nucleo:D9", "servo1:PWM", "gold", [ "h60", "*", "h-40" ] ]
+  ]
+}
